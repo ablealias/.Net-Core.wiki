@@ -6,3 +6,12 @@ go to commandline
 `C:\>where dotnet` (this will show the path of dotnet installed)
 
 `C:\> dotnet --version` (this will show installed version)
+
+To create a new project 
+
+`C:\YourFolder>dotnet new web -o ProjectName`
+
+**Web** is a template name in dotnet core framework, you could see many templates by giving the commandline code 
+`dotnet new --help`
+
+**-o** will create a **new project folder** depends on the name given after -o
