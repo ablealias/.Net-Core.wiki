@@ -15,3 +15,7 @@ To create a new project
 `dotnet new --help`
 
 **-o** will create a **new project folder** depends on the name given after -o
+
+**List of templates**
+
+![](https://github.com/ablealias/.Net-Core/blob/master/Core_Templates.PNG)
