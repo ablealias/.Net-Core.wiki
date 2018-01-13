@@ -19,3 +19,7 @@ To create a new project
 **List of templates**
 
 ![](https://github.com/ablealias/.Net-Core/blob/master/Core_Templates.PNG)
+
+To open the project in VisualStudio Code, enter below code in Command line from project folder
+
+`C:\YourFolder\ProjectFolder>code .`
