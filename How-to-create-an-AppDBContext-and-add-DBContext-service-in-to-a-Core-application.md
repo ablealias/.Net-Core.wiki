@@ -21,3 +21,16 @@ public class AppDbContext : DbContext
        services.AddMvc();
     }
 ````
+
+### To Connect SQL Server
+
+````
+services.AddDbContext<MovieContext>(options =>
+        options.UseSqlServer(Configuration.GetConnectionString("MovieContext")));
+````
+The ASP.NET Core Configuration system reads the **ConnectionString**. For local development, it gets the connection string from the **`appsettings.json`** file:
+````
+"ConnectionStrings": {
+  "MovieContext": "Server=(localdb)\\mssqllocaldb;Database=Movie-1;Trusted_Connection=True;MultipleActiveResultSets=true"
+}
+````
