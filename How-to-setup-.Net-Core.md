@@ -29,3 +29,7 @@ To build a project in Code, open the Terminal (Ctrl+~), Select the Powershell an
 `C:\YourFolder\ProjectFolder>dotnet build`
 
 ![](https://github.com/ablealias/.Net-Core/blob/master/terminal.PNG)
+
+To run the project, type the command `dotnet run`, for example
+
+![](https://github.com/ablealias/.Net-Core/blob/master/dotnet_run.PNG)
