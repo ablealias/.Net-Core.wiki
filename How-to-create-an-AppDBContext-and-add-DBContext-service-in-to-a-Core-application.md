@@ -16,7 +16,8 @@ public class AppDbContext : DbContext
 ````
     public void ConfigureServices(IServiceCollection services)
     {
-       services.AddDbContext<AppDbContext>(options => options.UseInMemoryDatabase("MyLocalDB"));
+       services.AddDbContext<AppDbContext>(options => 
+                                           options.UseInMemoryDatabase("MyLocalDB"));
        services.AddMvc();
     }
 ````
