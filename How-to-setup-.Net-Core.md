@@ -23,3 +23,9 @@ To create a new project
 To open the project in VisualStudio Code, enter below code in Command line from project folder
 
 `C:\YourFolder\ProjectFolder>code .`
+
+To build a project in Code, open the Terminal (Ctrl+~), Select the Powershell and type below command
+
+`C:\YourFolder\ProjectFolder>dotnet build`
+
+![](https://github.com/ablealias/.Net-Core/blob/master/terminal.PNG)
