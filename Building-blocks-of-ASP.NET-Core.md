@@ -1,0 +1,1 @@
+![](https://github.com/ablealias/.Net-Core/blob/master/dotnetcode_building_blocks.PNG?raw=true)
