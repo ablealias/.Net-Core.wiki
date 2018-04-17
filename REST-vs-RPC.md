@@ -11,4 +11,6 @@ RPC - Remote Procedure Call
 
 ![](https://github.com/ablealias/.Net-Core/blob/master/RESTvsRPC.PNG)
 
+![](https://github.com/ablealias/.Net-Core/blob/master/RESTorRPC.PNG)
+
 
