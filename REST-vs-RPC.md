@@ -9,4 +9,6 @@ REST stands for Representational State Transfer. REST is all about Resources.
 
 RPC - Remote Procedure Call
 
+![](https://github.com/ablealias/.Net-Core/blob/master/RESTvsRPC.PNG)
+
 
